@@ -1,3 +1,9 @@
+## 2026-11-27 — iOS: el paquete de avisos push entra al proyecto de Xcode (Claude Code, Opus 5.5)
+
+- `mobile/ios/App/CapApp-SPM/Package.swift` agrega `CapacitorPushNotifications` (lo genera `cap sync`; estaba sin commit desde el 17-nov, cuando el push se hizo sólo para Android). Sin esto, un `cap sync` limpio en otra máquina daba un proyecto de iOS distinto al del repo.
+- Compilado para el iPhone 15 (Debug, Personal Team): `BUILD SUCCEEDED` y firma válida. NO instalado: la cuenta gratis admite 3 apps de desarrollo y el iPhone ya tiene My Workspace, Torre y Portal Dealers. Android: APK debug instalada en el ZTE.
+- Falta para que el push ande en iOS: capacidad Push Notifications + APNs, que exigen el Apple Developer Program de pago.
+
 ## 2026-11-17 — Avisos push: app de Android y navegador (Claude Code, Sonnet 5.5, worktree `.claude/worktrees/push-notificaciones`, rama `feat/push-notificaciones` sobre `main` 07445c4) — push a git: NO (commits locales)
 
 **Qué (Miguel: «haces lo mismo del push para ... Facturo»):** avisos push con la receta del Portal de Dealers. **Todo apagado hasta poner las variables** (`PUSH_*`); sin ellas el backend arranca igual y avisa una vez en el log. Guía completa y pasos para Miguel: **`docs/push/README.md`**.
